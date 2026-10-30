@@ -3,8 +3,8 @@
   "image":"mcr.microsoft.com/devcontainers/base:ubuntu",
   "features":{
     "ghcr.io/devcontainers/features/java:1":{
-      "version":"21"
-      "installMaven":"True"
+      "version":"21",
+      "installMaven":"true"
     },
     "ghcr.io/devcontainers/features/desktop-lite:1":{}
   },
