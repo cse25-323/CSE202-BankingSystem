@@ -6,7 +6,7 @@ public class IndividualCustomer extends Customer{
     private String idNumber;
     private boolean employed;
 
-    public IndividualCustomer(String userId, String username,String password,String firstname, String surname, String idNumber,boolean employed,String address){
+    public IndividualCustomer(String userId, String username,String password, String address, String firstName, String surname, String idNumber,boolean employed){
         super(userId, username, password, address);
         this.firstName = firstName;
         this.surname = surname;

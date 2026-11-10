@@ -4,7 +4,7 @@ public class ChequeAccount extends Account{
     private String companyName;
     private String companyAddress;
 
-public ChequeAccount( String accountNumber, Customer customer,String companyAddress){
+public ChequeAccount( String accountNumber, Customer customer, String companyName,String companyAddress){
     super(accountNumber, customer);
     this.companyName = companyName;
     this.companyAddress = companyAddress;
