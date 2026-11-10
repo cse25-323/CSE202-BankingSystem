@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="620.0" prefWidth="520.0" spacing="10.0"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+   </padding>
+   <children>
+      <HBox spacing="10.0">
+         <children>
+            <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Bank Clerk" />
+            <Button mnemonicParsing="false" onAction="#onLogoutButtonClick" text="Log out" />
+         </children>
+      </HBox>
+      <Label style="-fx-font-weight: bold;" text="Register a new customer" />
+      <GridPane hgap="10.0" vgap="8.0">
+         <children>
+            <Label text="Customer type" GridPane.rowIndex="0" />
+            <ComboBox fx:id="customerTypeBox" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Username" GridPane.rowIndex="1" />
+            <TextField fx:id="usernameField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Password" GridPane.rowIndex="2" />
+            <PasswordField fx:id="passwordField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="Address" GridPane.rowIndex="3" />
+            <TextField fx:id="addressField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label text="First name" GridPane.rowIndex="4" />
+            <TextField fx:id="firstNameField" promptText="Individual only" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <Label text="Surname" GridPane.rowIndex="5" />
+            <TextField fx:id="surnameField" promptText="Individual only" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <Label text="Omang / passport no." GridPane.rowIndex="6" />
+            <TextField fx:id="idNumberField" promptText="Individual only" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            <Label text="Employed" GridPane.rowIndex="7" />
+            <CheckBox fx:id="employedCheckBox" mnemonicParsing="false" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            <Label text="Company name" GridPane.rowIndex="8" />
+            <TextField fx:id="companyNameField" promptText="Company only" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+            <Label text="Registration no." GridPane.rowIndex="9" />
+            <TextField fx:id="registrationNumberField" promptText="Company only" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+         </children>
+      </GridPane>
+      <Button mnemonicParsing="false" onAction="#onRegisterButtonClick" text="Register customer" />
+      <Separator />
+      <Label style="-fx-font-weight: bold;" text="Monthly interest" />
+      <Button mnemonicParsing="false" onAction="#onPayInterestButtonClick" text="Pay monthly interest" />
+      <Label fx:id="messageLabel" wrapText="true" />
+   </children>
+</VBox>
