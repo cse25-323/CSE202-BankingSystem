@@ -28,7 +28,7 @@ public void setCompanyAddress (String companyAddress){
 
 @Override
 public String getAccountType(){
-return "cheque";
+return "Cheque";
 }
 
 }
